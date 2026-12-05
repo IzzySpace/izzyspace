@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Izzy Utoro"/>
+<img src="./header.svg" width="100%" alt="Israel Utoro"/>
 
 <div align="center">
 
