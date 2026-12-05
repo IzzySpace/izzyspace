@@ -15,8 +15,8 @@
       <stop offset="100%" stop-color="#A855F7"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
-    <clipPath id="type"><rect x="375" y="262" height="40" width="0">
-      <animate attributeName="width" values="0;460;460;0" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
+    <clipPath id="type"><rect x="383" y="262" height="40" width="0">
+      <animate attributeName="width" values="0;445;445;0" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
     </rect></clipPath>
   </defs>
 
@@ -44,19 +44,19 @@
       <circle cx="60" cy="120" r="2" opacity="0.4"><animate attributeName="cy" values="120;160;120" dur="7s" repeatCount="indefinite"/></circle>
     </g>
 
-    <text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="104" font-weight="900" letter-spacing="4" fill="url(#txt)" filter="url(#glow)" opacity="0">IZZY UTORO
+    <text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="100" font-weight="900" letter-spacing="4" fill="url(#txt)" filter="url(#glow)" opacity="0">ISRAEL UTORO
       <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
     </text>
 
-    <text x="600" y="222" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="7" fill="#8B949E" opacity="0">SOLO DEVELOPER  ·  FOUNDER @ G3LABS
+    <text x="600" y="222" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="7" fill="#8B949E" opacity="0">SOLO DEVELOPER  ·  PYTHON  ·  FLUTTER
       <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="1s" fill="freeze"/>
     </text>
 
     <g clip-path="url(#type)">
-      <text x="380" y="292" font-family="Consolas, Menlo, Monaco, monospace" font-size="26" fill="#E6EDF3"><tspan fill="#00E5A0">❯</tspan> shipping products for Nigeria</text>
+      <text x="388" y="292" font-family="Consolas, Menlo, Monaco, monospace" font-size="26" fill="#E6EDF3"><tspan fill="#00E5A0">❯</tspan> shipping products people use</text>
     </g>
-    <rect x="382" y="270" width="13" height="28" fill="#00E5A0">
-      <animate attributeName="x" values="382;828;828;382" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
+    <rect x="390" y="270" width="13" height="28" fill="#00E5A0">
+      <animate attributeName="x" values="390;818;818;390" keyTimes="0;0.4;0.85;1" dur="7s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
     </rect>
   </g>
