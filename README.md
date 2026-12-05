@@ -1,39 +1,70 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:00E5A0,100:0077FF&text=Izzy%20Utoro&fontColor=ffffff&fontSize=44&desc=Solo%20developer%20%C2%B7%20G3Labs&descSize=18" width="100%" alt="banner"/>
+<img src="./header.svg" width="100%" alt="Izzy Utoro"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5A0&center=true&vCenter=true&width=500&lines=Flutter+%2B+Supabase;React+%2B+Node;Building+products+for+Nigeria)](https://git.io/typing-svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00B8FF)](https://linkedin.com/in/oghenefejiro-utoro-b0064542b)
+![Views](https://komarev.com/ghpvc/?username=USERNAME&label=VIEWS&color=A855F7&style=for-the-badge)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,supabase,react,nodejs,ts,postgres,figma,git&theme=dark" />
 
 </div>
 
-### About
+<h2 align="center">⚡ Building</h2>
 
-Solo developer in Nigeria building independent products under **G3Labs**.
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-### Projects
+### 💸 Kobo
+Offline budgeting for Nigerian students
 
-- **Kobo**: offline budgeting app for Nigerian university students
-- **PAU Campus Marketplace**: peer-to-peer marketplace for students
-- **Bonjour Meals**: food delivery ecosystem (customer, driver, POS)
-- **Event ticketing**: Paystack-powered ticketing site
+![](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![](https://img.shields.io/badge/Offline--first-00E5A0?style=flat-square)
 
-### Stack
+</td>
+<td width="50%" valign="top">
+
+### 🛒 PAU Marketplace
+Peer-to-peer campus marketplace
+
+![](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ Bonjour Meals
+Food delivery: customer, rider & POS apps
+
+![](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![](https://img.shields.io/badge/3_Apps-A855F7?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ Ticketing
+Event tickets with live Paystack payments
+
+![](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![](https://img.shields.io/badge/Node-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">📊 Activity</h2>
 
 <div align="center">
 
-![Tech](https://skillicons.dev/icons?i=flutter,dart,supabase,react,nodejs,ts,postgres,git,figma&perline=9)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5A0&icon_color=A855F7&text_color=E6EDF3&ring_color=00B8FF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5A0&text_color=E6EDF3" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=0D1117&color=E6EDF3&line=00E5A0&point=A855F7&area=true&area_color=00B8FF&hide_border=true" />
+
+<img width="100%" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake.svg" />
 
 </div>
-
-### Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5A0&icon_color=00E5A0" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5A0" />
-
-</div>
-
-### Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/oghenefejiro-utoro-b0064542b)
